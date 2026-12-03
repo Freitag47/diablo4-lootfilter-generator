@@ -34,7 +34,7 @@ try:
 except Exception:
     pass
 
-VERSION = "1.0"
+VERSION = "1.2"
 
 # Rules are written highest priority first, matching real game exports.
 # Flip if an in-game test ever shows the order inverted.
