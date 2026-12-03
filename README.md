@@ -64,7 +64,7 @@ amulet stays dark. The white tier additionally requires the stats the build mark
 (the little GA arrows on the guide) to actually be Greater Affixes; an enchanted
 affix can never become one, which is why this is checked per stat and not as a
 count. Ring 1/2 and the two dual-wield slots merge into one rule each, and weapon
-item types come from a per-class table (rogue melee is sword/dagger/hand crossbow,
+item types come from a per-class table (rogue melee is sword/dagger,
 and so on).
 
 Slots occupied by a unique don't contribute affixes to the pools, since a unique's
@@ -114,8 +114,8 @@ python -m pip install -r requirements.txt
 python -m playwright install chromium
 ```
 
-Maxroll builds, `--stats` and `--paste` need none of this, they run on a plain
-Python install. If a fetch aborts with `Playwright is required to fetch from a URL`
+Maxroll builds, saved pages, `--stats` and `--paste` need none of this, they run
+on a plain Python install. If a fetch aborts with `Playwright is required to fetch from a URL`
 or `Chromium is missing`, the two commands above are the fix.
 
 ## Usage
@@ -126,7 +126,8 @@ or `Chromium is missing`, the two commands above are the fix.
 | `d4_lootfilter.py "<url>" --print-detected` | also list the detected uniques and set charms |
 | `d4_lootfilter.py --stats "vulnerable damage, max life, ..."` | build from a manual stat list |
 | `d4_lootfilter.py --paste` | paste gear text from any site, end with an empty line |
-| `d4_lootfilter.py "<url>" --html saved.html` | read a saved Mobalytics page offline |
+| `d4_lootfilter.py saved.html` | read a saved InfinityBuilds/Mobalytics page offline (site recognized from the page) |
+| `d4_lootfilter.py "<url>" --html saved.html` | same, the link only picks the variant (`?variant=`) |
 
 | Flag | Meaning |
 |---|---|
@@ -146,10 +147,11 @@ back to a single pool rule that wants 2 matching affixes.
 ### Picking a variant
 
 Mobalytics and D4Builds put the open variant in the URL, so copying the link is
-enough. InfinityBuilds and Maxroll keep it in client state: switching tabs there
-changes nothing in the address bar, and a copied link cannot say which tab you
-meant. So for those builds the script lists the variants once it has the build
-and asks:
+enough; InfinityBuilds links do too when they carry `?variant=v-...`. Maxroll
+keeps it in client state: switching tabs there changes nothing in the address
+bar, and a copied link cannot say which tab you meant. A saved page doesn't
+carry the open tab either. So in those cases the script lists the variants once
+it has the build and asks:
 
 ```
 This build has 6 variants:
@@ -189,6 +191,16 @@ game data are handled by normalization plus a fuzzy fallback; anything that stil
 can't be mapped is listed as "unmapped" in the report instead of being dropped
 silently.
 
+D4LootBench's data stops at Season 14 (game 3.1.0). Uniques, unique charms and
+runewords added since then are topped up from
+[DiabloTools/d4data](https://github.com/DiabloTools/d4data), currently game
+3.3.0. Grab its `json/base/CoreTOC.dat.json` and run, after `generate_affixes.py`
+if you ran that:
+
+```
+python tools/add_d4data_uniques.py path/to/CoreTOC.dat.json
+```
+
 ## Adding a site
 
 An adapter only has to produce rows of `(slot, stat_name, wants_greater_affix)`
@@ -217,7 +229,13 @@ plus the build's unique names; id mapping, rule assembly and encoding are shared
   is never read. The weapon family comes from the item type inside the item id,
   not from the slot name: builds do park a two-handed bow in the `offhand` slot.
   The first variant is often an empty leveling planner, so the adapter defaults to
-  the first variant that actually carries wanted stats.
+  the first variant that actually carries wanted stats. As of December 2026 the
+  site sits behind a Cloudflare check that turns away headless browsers, so the
+  adapter opens a visible browser window: if the "verify you are human" box shows
+  up, tick it, and the window closes by itself once the build has loaded. The
+  clearance is kept in `.browser-profile/` next to the script, so later runs
+  usually get through without a click until it expires. A page saved in a normal
+  browser (Ctrl+S) works too, the flight payload is part of the saved HTML.
 - **Maxroll** (implemented): the only site that needs no browser. The guide HTML
   links its planner as `maxroll.gg/d4/planner/<id>`, and
   `planners.maxroll.gg/profiles/load/d4/<id>` hands that profile out as plain

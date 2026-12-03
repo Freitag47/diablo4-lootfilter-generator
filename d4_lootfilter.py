@@ -20,7 +20,9 @@ import json
 import re
 import struct
 import sys
+import unicodedata
 import urllib.request
+from html import unescape
 from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlparse
 
@@ -59,6 +61,11 @@ def _data_file(name: str) -> Path:
 def _norm(s: str) -> str:
     s = s.strip().lstrip("+%").strip().replace("'", "").replace("’", "")
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def _fold(s: str) -> str:
+    """_norm without accents: d4builds writes 'Berú', mobalytics 'beru'."""
+    return _norm(unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode())
 
 
 # Season/expansion prefix (S04_, X2_) and the suffixes the game uses for roll
@@ -219,6 +226,11 @@ class TalismanSetDB:
             for k in s["keys"]:
                 self.key2hash.setdefault(k, int(s["hash"], 16))
         self.keys_by_len = sorted(self.key2hash, key=len, reverse=True)
+        # "Fer of the Sightless" belongs to "Legacy of the Sightless", which the
+        # suffix match can't see, so pieces are looked up by their own name too
+        self.piece2hash = {_fold(it["name"]): int(s["hash"], 16)
+                           for s in doc["talismanSets"]
+                           for it in s.get("items", []) if it.get("name")}
         self.int2name = {_norm(s["internal"]): s["name"]
                          for s in doc["talismanSets"] if s.get("internal")}
 
@@ -233,6 +245,8 @@ class TalismanSetDB:
         k = _norm(slug)
         if k in self.key2hash:
             return self.key2hash[k]
+        if _fold(slug) in self.piece2hash:
+            return self.piece2hash[_fold(slug)]
         for sk in self.keys_by_len:          # longest set slug first
             if k.endswith(sk):
                 return self.key2hash[sk]
@@ -319,7 +333,7 @@ def _filter_bytes(name, rules):
 # slot -> item type mapping
 # --------------------------------------------------------------------------
 CLASS_NAMES = ("barbarian", "druid", "necromancer", "rogue", "sorcerer",
-               "spiritborn", "paladin")
+               "spiritborn", "paladin", "warlock")
 
 ARMOR_SLOT_TYPES = {
     "helm": ["helm"], "chest-armor": ["chest-armor"], "gloves": ["gloves"],
@@ -327,19 +341,26 @@ ARMOR_SLOT_TYPES = {
 }
 
 CLASS_WEAPONS = {
-    "rogue":       {"1h": ["sword", "dagger", "hand-crossbow"],
+    "rogue":       {"1h": ["sword", "dagger"],
                     "2h": [], "ranged": ["bow", "crossbow"], "offhand": []},
-    "barbarian":   {"1h": ["axe", "mace", "sword"],
+    "barbarian":   {"1h": ["axe", "mace", "sword", "flail"],
                     "2h": ["two-handed-axe", "two-handed-mace", "two-handed-sword", "polearm"],
                     "ranged": [], "offhand": []},
-    "necromancer": {"1h": ["sword", "dagger", "wand", "scythe"],
+    "necromancer": {"1h": ["sword", "dagger", "wand", "scythe", "flail"],
                     "2h": ["two-handed-sword", "two-handed-scythe"],
                     "ranged": [], "offhand": ["focus", "shield"]},
     "sorcerer":    {"1h": ["wand"], "2h": ["staff"], "ranged": [], "offhand": ["focus"]},
-    "druid":       {"1h": ["axe", "mace"],
+    "druid":       {"1h": ["axe", "mace", "flail"],
                     "2h": ["two-handed-axe", "two-handed-mace", "staff"],
                     "ranged": [], "offhand": ["totem"]},
-    "spiritborn":  {"1h": [], "2h": ["staff", "polearm"], "ranged": [], "offhand": []},
+    "spiritborn":  {"1h": [], "2h": ["glaive", "polearm", "quarterstaff"],
+                    "ranged": [], "offhand": []},
+    "paladin":     {"1h": ["axe", "mace", "sword", "flail"],
+                    "2h": ["two-handed-axe", "two-handed-mace", "two-handed-sword"],
+                    "ranged": [], "offhand": ["shield"]},
+    "warlock":     {"1h": ["axe", "dagger", "mace", "sword", "flail"],
+                    "2h": ["two-handed-axe", "two-handed-mace", "two-handed-sword"],
+                    "ranged": [], "offhand": ["focus"]},
 }
 
 SLOT_LABELS = {"chest-armor": "Chest", "ring": "Rings", "dual-wield-weapon": "Melee",
@@ -365,7 +386,7 @@ def slot_type_keys(slot, cls):
         keys = ["two-handed-sword", "two-handed-axe", "polearm"]
     elif "two-handed" in base:
         keys = w.get("2h")
-    elif "off-hand" in base:
+    elif "off-hand" in base or base == "offhand":
         keys = w.get("offhand")
     elif "main-hand" in base or "weapon" in base:
         keys = (w.get("1h") or []) + (w.get("2h") or [])
@@ -591,8 +612,12 @@ def _playwright():
     return sync_playwright
 
 
-def _launch_chromium(pw):
+def _launch_chromium(pw, profile=None):
+    """Headless browser, or with a profile dir a visible window whose cookies
+    outlive the run (a persistent context, closed the same way)."""
     try:
+        if profile is not None:
+            return pw.chromium.launch_persistent_context(str(profile), headless=False)
         return pw.chromium.launch(headless=True)
     except Exception as e:
         if "xecutable doesn't exist" in str(e) or "playwright install" in str(e):
@@ -632,7 +657,7 @@ def _preloaded_state_from_html(html):
 # d4builds (the build streams in client-side, so read the rendered DOM)
 # --------------------------------------------------------------------------
 _D4B_DOM_JS = """() => {
-  const CLASSES = ['barbarian','druid','necromancer','rogue','sorcerer','spiritborn','paladin'];
+  const CLASSES = ['barbarian','druid','necromancer','rogue','sorcerer','spiritborn','paladin','warlock'];
   const dd = document.querySelector('.stat__dropdown');
   const cls = dd ? (dd.className.split(/\\s+/).find(t => CLASSES.includes(t)) || null) : null;
   const groups = [...document.querySelectorAll('.builder__stats__group')].map(g => ({
@@ -705,11 +730,12 @@ def fetch_d4builds_playwright(url, timeout_ms=90000):
             b.close()
 
 
-def extract_d4builds(data, include_tempering=False):
+def extract_d4builds(data, include_tempering=False, type_keys=()):
     """DOM data -> (gear_rows, unique_names, charm_names, has_seal, cls).
     Slot labels normalize to the same families as Mobalytics slugs. Slots
     holding a unique/mythic contribute no pool affixes. Plain stat rows have
-    no icon in their dropdown; tempering/aspect/transfigure rows do."""
+    no icon in their dropdown; tempering/aspect/transfigure rows do. Weapon
+    groups open with a row naming the weapon type ("Crossbow"), not a stat."""
     unique_slots = {_norm(it["slot"]) for it in data["items"]
                     if it["kind"] in ("unique", "mythic")}
     rows = []
@@ -721,6 +747,8 @@ def extract_d4builds(data, include_tempering=False):
             if not st["filled"] or not st["name"]:
                 continue
             if re.fullmatch(r"stat-\d+", _norm(st["name"])):    # empty placeholder
+                continue
+            if _norm(st["name"]) in type_keys:
                 continue
             name, icon = st["name"], st.get("icon") or ""
             if icon:
@@ -752,7 +780,7 @@ ARMOR_TYPES = {"helm": "helm", "chest": "chest-armor", "gloves": "gloves",
 WEAP_RANGED = ("2hbow", "2hcrossbow", "bow", "crossbow")
 WEAP_OFF_HAND = ("1hfocus", "1hshield", "1htotem", "focus", "shield", "totem")
 WEAP_TWO_HAND = ("2hsword", "2haxe", "2hmace", "2hscythe", "2hstaff", "2hpolearm",
-                 "2hglaive", "2hquarterstaff", "quarterstaff")
+                 "2hglaive", "2hquarterstaff", "quarterstaff", "glaive")
 WEAP_ONE_HAND = ("1hsword", "1haxe", "1hmace", "1hdagger", "1hwand", "1hscythe",
                  "1hflail", "1hcrossbow", "sword", "axe", "mace", "dagger", "wand")
 
@@ -809,7 +837,7 @@ def _charm_name(charm_id, udb, tset_db):
     m = re.match(r"^talisman-charm-unique-(.+)$", c)
     if m:
         return udb.name_by_internal(m.group(1)) or c
-    return c
+    return udb.name_by_internal(c) or c     # seasonal charms: S15_Charm_Unique_HellfireTorch
 
 
 def _prompt_variant(labels, default):
@@ -836,14 +864,24 @@ def _prompt_variant(labels, default):
 # The payload is streamed as self.__next_f.push([1,"<chunk>"]) calls; the chunks
 # concatenate into one text that carries the build as plain JSON. (itemName
 # exists too, but holds whatever language the build author used.)
-_INF_FLIGHT_JS = """() => {
-  let out = '';
-  for (const s of document.querySelectorAll('script')) {
-    const m = (s.textContent || '').match(/self\\.__next_f\\.push\\(\\[1,(.*)\\]\\)$/s);
-    if (m) { try { out += JSON.parse(m[1]); } catch (e) {} }
-  }
-  return out;
-}"""
+_INF_PUSH = re.compile(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)')
+
+INF_BLOCKED = (
+    "The build never loaded past InfinityBuilds' Cloudflare check. Try again and\n"
+    "tick the check in the browser window, or open the build in your own browser,\n"
+    "save it with Ctrl+S (\"Webpage, HTML only\" is enough) and give the saved\n"
+    "file instead of the link:\n"
+    "  python d4_lootfilter.py \"C:\\path\\to\\build.html\"\n"
+    "run.bat takes the file path too (or drag the file into its window).")
+
+# Keeps the Cloudflare clearance between runs, so the check only comes back
+# once it has expired.
+INF_PROFILE = Path(__file__).resolve().parent / ".browser-profile"
+
+
+def _inf_flight(html):
+    return "".join(json.loads(m.group(1)) for m in _INF_PUSH.finditer(html))
+
 
 INF_ARMOR_SLOTS = {
     "helm": "helm", "chest": "chest-armor", "gloves": "gloves", "pants": "pants",
@@ -889,27 +927,50 @@ def _infinitybuilds_payload(flight, title):
     variants = json.loads(_json_slice(flight, flight.index("[", m.start())))
     cm = re.search(r'"classId":"([^"]+)"', flight)
     name = re.sub(r"\s*[|｜]\s*InfinityBuilds\s*$", "", (title or "").strip())
+    # "Ring Of FireKuna - Firewall: D4 Sorcerer Build, Season 15"
+    name = re.sub(r":\s*D4 \w+ Build\b.*$", "", name)
     return {"variants": variants, "cls": cm.group(1) if cm else None, "name": name or None}
 
 
-def fetch_infinitybuilds_playwright(url, timeout_ms=90000):
+def infinitybuilds_from_html(html):
+    m = re.search(r"<title>([^<]*)</title>", html)
+    return _infinitybuilds_payload(_inf_flight(html), unescape(m.group(1)) if m else None)
+
+
+def fetch_infinitybuilds_playwright(url, timeout_ms=90000, wait_s=180):
+    """The site sits behind a Cloudflare check that turns headless browsers
+    away, so this opens a visible window: the user ticks the check there and
+    the page is read once the build has loaded. No user agent override and no
+    blocked requests here, the check needs the browser as it is."""
     with _playwright()() as pw:
-        b = _launch_chromium(pw)
+        ctx = _launch_chromium(pw, profile=INF_PROFILE)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
         try:
-            ctx = b.new_context(viewport={"width": 1600, "height": 2400}, user_agent=_UA)
-            ctx.route("**/*", lambda r: r.abort()
-                      if r.request.resource_type in ("image", "media", "font")
-                      else r.continue_())
-            page = ctx.new_page()
             page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
-            for _ in range(40):
-                flight = page.evaluate(_INF_FLIGHT_JS)
+            told = False
+            for i in range(wait_s * 2):
+                try:
+                    html = page.content()
+                except Exception:       # mid navigation, right after the check
+                    html = ""
+                flight = _inf_flight(html)
                 if '"variants":[{"id":"v-' in flight:
                     return _infinitybuilds_payload(flight, page.title())
+                # a quick pass needs no hint; the check may still clear on its own
+                if not told and i >= 10 and "/cdn-cgi/challenge-platform/" in html:
+                    print("Waiting for InfinityBuilds' Cloudflare check. If the browser\n"
+                          "window asks you to confirm you are human, tick the box there;\n"
+                          "the window closes by itself once the build has loaded.",
+                          file=sys.stderr)
+                    told = True
                 page.wait_for_timeout(500)
-            raise RuntimeError("infinitybuilds build data never populated")
+            raise SystemExit(INF_BLOCKED)
+        except Exception:
+            if page.is_closed():
+                raise SystemExit(INF_BLOCKED)
+            raise
         finally:
-            b.close()
+            ctx.close()
 
 
 def _inf_wanted_stats(v):
@@ -1314,7 +1375,8 @@ def main():
     ap = argparse.ArgumentParser(
         description="Generate a Diablo 4 loot filter import code from a build URL.")
     ap.add_argument("url", nargs="?",
-                    help="Mobalytics, D4Builds, InfinityBuilds or Maxroll build URL")
+                    help="Mobalytics, D4Builds, InfinityBuilds or Maxroll build URL, "
+                         "or a saved InfinityBuilds/Mobalytics page")
     ap.add_argument("--variant", help="Mobalytics variant id, d4builds var index, "
                                       "or InfinityBuilds/Maxroll variant index/name")
     ap.add_argument("--name", help="filter name shown in game (max 30 chars)")
@@ -1337,7 +1399,8 @@ def main():
     ap.add_argument("--stats", help="build from a comma-separated stat list, no browser")
     ap.add_argument("--paste", action="store_true",
                     help="read gear text from stdin, no browser")
-    ap.add_argument("--html", help="read a saved Mobalytics page instead of fetching")
+    ap.add_argument("--html", help="read a saved InfinityBuilds/Mobalytics page "
+                                   "instead of fetching")
     ap.add_argument("--dump-json", help="save the raw extracted build data")
     ap.add_argument("--version", action="version", version=f"%(prog)s {VERSION}")
     args = ap.parse_args()
@@ -1359,27 +1422,41 @@ def main():
         _report(name, None, rep, code, args.print_detected)
         return
 
+    # run.bat asks for one thing only, so a saved page may stand in for the link
+    if args.url and not args.html and Path(args.url).is_file():
+        args.html, args.url = args.url, None
     if not args.url and not args.html:
         ap.error("give a build URL, or use --stats / --paste / --html")
 
-    site = detect_site(args.url) if args.url else "mobalytics"
+    page_html = (Path(args.html).read_text(encoding="utf-8", errors="replace")
+                 if args.html else None)
+    if args.url:
+        site = detect_site(args.url)
+    else:
+        site = "infinitybuilds" if _INF_PUSH.search(page_html) else "mobalytics"
     if site == "d4builds" and not args.html:
         url = d4builds_variant_url(args.url, args.variant)
         data = fetch_d4builds_playwright(url)
         if args.dump_json:
             Path(args.dump_json).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-        rows, uniques, charm_slugs, has_seal, page_cls = extract_d4builds(data, args.include_tempering)
+        rows, uniques, charm_slugs, has_seal, page_cls = extract_d4builds(
+            data, args.include_tempering, itype_db.key2hash)
         var_idx = (parse_qs(urlparse(url).query).get("var") or ["0"])[0]
         vnames = data.get("variants") or []
         variant_id = (vnames[int(var_idx)] if var_idx.isdigit() and int(var_idx) < len(vnames)
                       and vnames[int(var_idx)] else var_idx)
         page_name = _d4builds_build_name(data.get("name"))
         cls = args.cls or page_cls or detect_class(args.url, adb, rows)
-    elif site == "infinitybuilds" and not args.html:
-        data = fetch_infinitybuilds_playwright(args.url)
+    elif site == "infinitybuilds":
+        data = (infinitybuilds_from_html(page_html) if page_html is not None
+                else fetch_infinitybuilds_playwright(args.url))
         if args.dump_json:
             Path(args.dump_json).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-        want = args.variant if args.variant is not None else _inf_prompt_variant(data)
+        # shared links can name the open tab (?variant=v-...)
+        url_var = ((parse_qs(urlparse(args.url).query).get("variant") or [None])[0]
+                   if args.url else None)
+        want = (args.variant if args.variant is not None
+                else url_var or _inf_prompt_variant(data))
         (variant_id, rows, uniques, charm_slugs, has_seal,
          page_cls) = extract_infinitybuilds(data, want, adb, udb, tset_db,
                                             args.include_tempering)
@@ -1396,8 +1473,8 @@ def main():
         page_name = data.get("name")
         cls = args.cls or page_cls or detect_class(args.url, adb, rows)
     else:
-        if args.html:
-            state = _preloaded_state_from_html(Path(args.html).read_text(encoding="utf-8", errors="replace"))
+        if page_html is not None:
+            state = _preloaded_state_from_html(page_html)
         elif site == "mobalytics":
             state = fetch_state_playwright(args.url)
         else:

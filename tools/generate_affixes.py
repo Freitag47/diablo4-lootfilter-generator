@@ -48,6 +48,11 @@ EXTRA_ALIASES = {
     "all-resistance": "resistance-to-all-elements",
     "max-resource": "maximum-resource",
 }
+# The in-game item type picker (game 3.3.0) has Flail, Glaive and Quarterstaff,
+# which D4LootBench lacks, and no Hand Crossbow: no item uses that type anymore.
+EXTRA_ITEM_TYPES = {"0x00234A98": "Flail", "0x00165271": "Glaive",
+                    "0x0016D22D": "Quarterstaff"}
+DROP_ITEM_TYPES = {"Hand Crossbow"}
 _SMALL = {"of", "to", "the", "on", "per"}
 
 
@@ -166,9 +171,12 @@ def main():
     for a in data.get("itemTypes", []):
         h = a.get("hash")
         dn = a.get("displayName", "")
-        if not h or not dn:
+        if not h or not dn or dn in DROP_ITEM_TYPES:
             continue
         itypes.append({"hash": h.upper().replace("0X", "0x"), "name": dn, "keys": [norm(dn)]})
+    for h, dn in EXTRA_ITEM_TYPES.items():
+        if h not in {t["hash"] for t in itypes}:
+            itypes.append({"hash": h, "name": dn, "keys": [norm(dn)]})
     iout = out.parent / "item_types.json"
     iout.write_text(json.dumps(
         {"_meta": {"source": "Derived from ThunderEagle/D4LootBench d4-data.json (MIT)."},

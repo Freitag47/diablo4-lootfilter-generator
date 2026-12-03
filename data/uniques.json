@@ -1,6 +1,7 @@
 {
   "_meta": {
-    "source": "Derived from ThunderEagle/D4LootBench d4-data.json (MIT)."
+    "source": "Derived from ThunderEagle/D4LootBench d4-data.json (MIT).",
+    "d4data_topup": "241 entries added from DiabloTools/d4data (MIT) by tools/add_d4data_uniques.py"
   },
   "uniques": [
     {
@@ -6940,6 +6941,2175 @@
       "classes": [],
       "keys": [
         "heir-of-perdition"
+      ]
+    },
+    {
+      "hash": "0x000368E9",
+      "name": "The Furnace",
+      "internal": "2HMace_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "the-furnace"
+      ]
+    },
+    {
+      "hash": "0x00273C4B",
+      "name": "Egg",
+      "internal": "2HScythe_Unique_AF_001_Powerup",
+      "classes": [],
+      "keys": [
+        "egg"
+      ]
+    },
+    {
+      "hash": "0x00276D3F",
+      "name": "Dirge of Airidah",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Druid_01_x2",
+      "classes": [],
+      "keys": [
+        "dirge-of-airidah"
+      ]
+    },
+    {
+      "hash": "0x00276D97",
+      "name": "Greenwalker's Signet",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Druid_02_x2",
+      "classes": [],
+      "keys": [
+        "greenwalkers-signet"
+      ]
+    },
+    {
+      "hash": "0x00276D9B",
+      "name": "Fractured Runestone",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Druid_03_x2",
+      "classes": [],
+      "keys": [
+        "fractured-runestone"
+      ]
+    },
+    {
+      "hash": "0x00276D9E",
+      "name": "Accord of the Wilds",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Druid_04_x2",
+      "classes": [],
+      "keys": [
+        "accord-of-the-wilds"
+      ]
+    },
+    {
+      "hash": "0x00276DA0",
+      "name": "Mark of the Old Wolf",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Druid_05_x2",
+      "classes": [],
+      "keys": [
+        "mark-of-the-old-wolf"
+      ]
+    },
+    {
+      "hash": "0x00276DA2",
+      "name": "Fury of the Wilds",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Druid_06_x2",
+      "classes": [],
+      "keys": [
+        "fury-of-the-wilds"
+      ]
+    },
+    {
+      "hash": "0x00276DA4",
+      "name": "Might of the Ursine",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Druid_07_x2",
+      "classes": [],
+      "keys": [
+        "might-of-the-ursine"
+      ]
+    },
+    {
+      "hash": "0x00276DAD",
+      "name": "The Butcher's Cleaver",
+      "internal": "Talisman_Charm_Unique_1HAxe_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "the-butchers-cleaver"
+      ]
+    },
+    {
+      "hash": "0x00276DAF",
+      "name": "Thousand-Eye Reaver",
+      "internal": "Talisman_Charm_Unique_1HAxe_Unique_Generic_003",
+      "classes": [],
+      "keys": [
+        "thousand-eye-reaver"
+      ]
+    },
+    {
+      "hash": "0x00276DB1",
+      "name": "Rustbitten Dirk",
+      "internal": "Talisman_Charm_Unique_1HDagger_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "rustbitten-dirk"
+      ]
+    },
+    {
+      "hash": "0x00276DB3",
+      "name": "Azurewrath",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Generic_100",
+      "classes": [],
+      "keys": [
+        "azurewrath"
+      ]
+    },
+    {
+      "hash": "0x00276DB6",
+      "name": "Banished Lord's Talisman",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Generic_101",
+      "classes": [],
+      "keys": [
+        "banished-lords-talisman"
+      ]
+    },
+    {
+      "hash": "0x00276DB8",
+      "name": "Blood-Mad Idol",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Generic_102",
+      "classes": [],
+      "keys": [
+        "blood-mad-idol"
+      ]
+    },
+    {
+      "hash": "0x00276DBA",
+      "name": "Penitent Greaves",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "penitent-greaves"
+      ]
+    },
+    {
+      "hash": "0x00276DBD",
+      "name": "Flickerstep",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Generic_002",
+      "classes": [],
+      "keys": [
+        "flickerstep"
+      ]
+    },
+    {
+      "hash": "0x00276DC0",
+      "name": "Yen's Blessing",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Generic_003",
+      "classes": [],
+      "keys": [
+        "yens-blessing"
+      ]
+    },
+    {
+      "hash": "0x00276DC3",
+      "name": "Razorplate",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Generic_100",
+      "classes": [],
+      "keys": [
+        "razorplate"
+      ]
+    },
+    {
+      "hash": "0x00276DC5",
+      "name": "Soulbrand",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Generic_101",
+      "classes": [],
+      "keys": [
+        "soulbrand"
+      ]
+    },
+    {
+      "hash": "0x00276DC7",
+      "name": "Fists of Fate",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Generic_002",
+      "classes": [],
+      "keys": [
+        "fists-of-fate"
+      ]
+    },
+    {
+      "hash": "0x00276DC9",
+      "name": "Frostburn",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Generic_003",
+      "classes": [],
+      "keys": [
+        "frostburn"
+      ]
+    },
+    {
+      "hash": "0x00276DCB",
+      "name": "Paingorger's Gauntlets",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Generic_004",
+      "classes": [],
+      "keys": [
+        "paingorgers-gauntlets"
+      ]
+    },
+    {
+      "hash": "0x00276DCD",
+      "name": "Wyrdskin",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Generic_005",
+      "classes": [],
+      "keys": [
+        "wyrdskin"
+      ]
+    },
+    {
+      "hash": "0x00276DCF",
+      "name": "Godslayer Crown",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Generic_003",
+      "classes": [],
+      "keys": [
+        "godslayer-crown"
+      ]
+    },
+    {
+      "hash": "0x00276DD1",
+      "name": "Temerity",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Generic_100",
+      "classes": [],
+      "keys": [
+        "temerity"
+      ]
+    },
+    {
+      "hash": "0x00276DD5",
+      "name": "Tassets of the Dawning Sky",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Generic_101",
+      "classes": [],
+      "keys": [
+        "tassets-of-the-dawning-sky"
+      ]
+    },
+    {
+      "hash": "0x00276DD7",
+      "name": "Tibault's Will",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Generic_102",
+      "classes": [],
+      "keys": [
+        "tibaults-will"
+      ]
+    },
+    {
+      "hash": "0x00276DD9",
+      "name": "Mother's Embrace",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Generic_100",
+      "classes": [],
+      "keys": [
+        "mothers-embrace"
+      ]
+    },
+    {
+      "hash": "0x00276DDB",
+      "name": "X'Fal's Corroded Signet",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Generic_102",
+      "classes": [],
+      "keys": [
+        "xfals-corroded-signet"
+      ]
+    },
+    {
+      "hash": "0x00276DDE",
+      "name": "Wendigo Brand",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Generic_103",
+      "classes": [],
+      "keys": [
+        "wendigo-brand"
+      ]
+    },
+    {
+      "hash": "0x00276DE0",
+      "name": "Shard of Verathiel",
+      "internal": "Talisman_Charm_Unique_S05_BSK_1HSword_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "shard-of-verathiel"
+      ]
+    },
+    {
+      "hash": "0x00276DE2",
+      "name": "Locran's Talisman",
+      "internal": "Talisman_Charm_Unique_S05_BSK_Amulet_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "locrans-talisman"
+      ]
+    },
+    {
+      "hash": "0x00276DE4",
+      "name": "Rakanoth's Wake",
+      "internal": "Talisman_Charm_Unique_S05_BSK_Boots_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "rakanoths-wake"
+      ]
+    },
+    {
+      "hash": "0x00276DE6",
+      "name": "Endurant Faith",
+      "internal": "Talisman_Charm_Unique_S05_BSK_Gloves_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "endurant-faith"
+      ]
+    },
+    {
+      "hash": "0x00276DE8",
+      "name": "Crown of Lucion",
+      "internal": "Talisman_Charm_Unique_S05_BSK_Helm_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "crown-of-lucion"
+      ]
+    },
+    {
+      "hash": "0x00278117",
+      "name": "Mantle of the Grey",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Paladin_001",
+      "classes": [],
+      "keys": [
+        "mantle-of-the-grey"
+      ]
+    },
+    {
+      "hash": "0x002781D8",
+      "name": "Herald of Zakarum",
+      "internal": "Talisman_Charm_Unique_1HShield_Unique_Paladin_004",
+      "classes": [],
+      "keys": [
+        "herald-of-zakarum"
+      ]
+    },
+    {
+      "hash": "0x002781EF",
+      "name": "Griswold's Opus",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Paladin_002",
+      "classes": [],
+      "keys": [
+        "griswolds-opus"
+      ]
+    },
+    {
+      "hash": "0x0027820E",
+      "name": "Argent Veil",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Paladin_001",
+      "classes": [],
+      "keys": [
+        "argent-veil"
+      ]
+    },
+    {
+      "hash": "0x0027821D",
+      "name": "Seal of the Second Trumpet",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Paladin_002",
+      "classes": [],
+      "keys": [
+        "seal-of-the-second-trumpet"
+      ]
+    },
+    {
+      "hash": "0x00278225",
+      "name": "Judicant's Glaivehelm",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Paladin_002",
+      "classes": [],
+      "keys": [
+        "judicants-glaivehelm"
+      ]
+    },
+    {
+      "hash": "0x00278237",
+      "name": "Sanctis of Kethamar",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Paladin_002",
+      "classes": [],
+      "keys": [
+        "sanctis-of-kethamar"
+      ]
+    },
+    {
+      "hash": "0x0027823F",
+      "name": "Sundered Night",
+      "internal": "Talisman_Charm_Unique_2HAxe_Unique_Paladin_001",
+      "classes": [],
+      "keys": [
+        "sundered-night"
+      ]
+    },
+    {
+      "hash": "0x00278247",
+      "name": "Cathedral's Song",
+      "internal": "Talisman_Charm_Unique_1HShield_Unique_Paladin_005",
+      "classes": [],
+      "keys": [
+        "cathedrals-song"
+      ]
+    },
+    {
+      "hash": "0x0027824D",
+      "name": "Arcadia",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Paladin_002",
+      "classes": [],
+      "keys": [
+        "arcadia"
+      ]
+    },
+    {
+      "hash": "0x002783EE",
+      "name": "Gladiator's Triumph",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Rogue_98",
+      "classes": [],
+      "keys": [
+        "gladiators-triumph"
+      ]
+    },
+    {
+      "hash": "0x002783F0",
+      "name": "Scoundrel's Kiss",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Rogue_101",
+      "classes": [],
+      "keys": [
+        "scoundrels-kiss"
+      ]
+    },
+    {
+      "hash": "0x002783F2",
+      "name": "Fist of the Iron Rose",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Rogue_001_x2",
+      "classes": [],
+      "keys": [
+        "fist-of-the-iron-rose"
+      ]
+    },
+    {
+      "hash": "0x002783F4",
+      "name": "Sea Lord's Fine Gloves",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Rogue_002_x2",
+      "classes": [],
+      "keys": [
+        "sea-lords-fine-gloves"
+      ]
+    },
+    {
+      "hash": "0x002783F6",
+      "name": "Condemnation",
+      "internal": "Talisman_Charm_Unique_1HDagger_Unique_Rogue_001",
+      "classes": [],
+      "keys": [
+        "condemnation"
+      ]
+    },
+    {
+      "hash": "0x002783F8",
+      "name": "Cowl of the Nameless",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Rogue_001",
+      "classes": [],
+      "keys": [
+        "cowl-of-the-nameless"
+      ]
+    },
+    {
+      "hash": "0x002783FA",
+      "name": "Assassin's Stride",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Rogue_101",
+      "classes": [],
+      "keys": [
+        "assassins-stride"
+      ]
+    },
+    {
+      "hash": "0x002783FC",
+      "name": "Etna's Lost Dagger",
+      "internal": "Talisman_Charm_Unique_1HDagger_Unique_Rogue_003_x2",
+      "classes": [],
+      "keys": [
+        "etnas-lost-dagger"
+      ]
+    },
+    {
+      "hash": "0x002783FE",
+      "name": "Scoundrel's Leathers",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Rogue_100",
+      "classes": [],
+      "keys": [
+        "scoundrels-leathers"
+      ]
+    },
+    {
+      "hash": "0x00278400",
+      "name": "Saboteur's Signet",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Rogue_102",
+      "classes": [],
+      "keys": [
+        "saboteurs-signet"
+      ]
+    },
+    {
+      "hash": "0x00278402",
+      "name": "Misericorde",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Rogue_001_x2",
+      "classes": [],
+      "keys": [
+        "misericorde"
+      ]
+    },
+    {
+      "hash": "0x00278404",
+      "name": "Beastfall Boots",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Rogue_100",
+      "classes": [],
+      "keys": [
+        "beastfall-boots"
+      ]
+    },
+    {
+      "hash": "0x00278406",
+      "name": "Writhing Band of Trickery",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Rogue_100",
+      "classes": [],
+      "keys": [
+        "writhing-band-of-trickery"
+      ]
+    },
+    {
+      "hash": "0x00278408",
+      "name": "The Umbracrux",
+      "internal": "Talisman_Charm_Unique_S05_BSK_1HDagger_Unique_Rogue_001",
+      "classes": [],
+      "keys": [
+        "the-umbracrux"
+      ]
+    },
+    {
+      "hash": "0x00278C5D",
+      "name": "Sunbird's Gorget",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Spiritborn_100",
+      "classes": [],
+      "keys": [
+        "sunbirds-gorget"
+      ]
+    },
+    {
+      "hash": "0x00278C6D",
+      "name": "Jacinth Shell",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Spiritborn_013_x1",
+      "classes": [],
+      "keys": [
+        "jacinth-shell"
+      ]
+    },
+    {
+      "hash": "0x00278C75",
+      "name": "Wushe Nak Pa",
+      "internal": "Talisman_Charm_Unique_Glaive_Unique_Spiritborn_010_x1",
+      "classes": [],
+      "keys": [
+        "wushe-nak-pa"
+      ]
+    },
+    {
+      "hash": "0x00278C79",
+      "name": "Harmony of Ebewaka",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Spiritborn_009_x1",
+      "classes": [],
+      "keys": [
+        "harmony-of-ebewaka"
+      ]
+    },
+    {
+      "hash": "0x00278C80",
+      "name": "Loyalty's Mantle",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Spiritborn_011_x1",
+      "classes": [],
+      "keys": [
+        "loyaltys-mantle"
+      ]
+    },
+    {
+      "hash": "0x00278C85",
+      "name": "Protection of the Prime",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Spiritborn_015_x1",
+      "classes": [],
+      "keys": [
+        "protection-of-the-prime"
+      ]
+    },
+    {
+      "hash": "0x00278C87",
+      "name": "Balazan's Maxtlatl",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Spiritborn_100",
+      "classes": [],
+      "keys": [
+        "balazans-maxtlatl"
+      ]
+    },
+    {
+      "hash": "0x00278C8A",
+      "name": "Sunstained War-Crozier",
+      "internal": "Talisman_Charm_Unique_Quarterstaff_Unique_Spiritborn_001",
+      "classes": [],
+      "keys": [
+        "sunstained-war-crozier"
+      ]
+    },
+    {
+      "hash": "0x00278C8C",
+      "name": "Sepazontec",
+      "internal": "Talisman_Charm_Unique_Quarterstaff_Unique_Spiritborn_012_x1",
+      "classes": [],
+      "keys": [
+        "sepazontec"
+      ]
+    },
+    {
+      "hash": "0x00278C8F",
+      "name": "Rod of Kepeleke",
+      "internal": "Talisman_Charm_Unique_Quarterstaff_Unique_Spiritborn_016_x1",
+      "classes": [],
+      "keys": [
+        "rod-of-kepeleke"
+      ]
+    },
+    {
+      "hash": "0x00278C91",
+      "name": "Wound Drinker",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Spiritborn_001_x1",
+      "classes": [],
+      "keys": [
+        "wound-drinker"
+      ]
+    },
+    {
+      "hash": "0x00278C93",
+      "name": "Ring of Writhing Moon",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Spiritborn_002_x1",
+      "classes": [],
+      "keys": [
+        "ring-of-writhing-moon"
+      ]
+    },
+    {
+      "hash": "0x00278C95",
+      "name": "Ring of the Midnight Sun",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Spiritborn_006_x1",
+      "classes": [],
+      "keys": [
+        "ring-of-the-midnight-sun"
+      ]
+    },
+    {
+      "hash": "0x00278C98",
+      "name": "Echo of Kwatli",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Spiritborn_101",
+      "classes": [],
+      "keys": [
+        "echo-of-kwatli"
+      ]
+    },
+    {
+      "hash": "0x00278C9A",
+      "name": "Protean Heart",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Spiritborn_102",
+      "classes": [],
+      "keys": [
+        "protean-heart"
+      ]
+    },
+    {
+      "hash": "0x00278C9C",
+      "name": "Widow's Web",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Spiritborn_103",
+      "classes": [],
+      "keys": [
+        "widows-web"
+      ]
+    },
+    {
+      "hash": "0x00278C9E",
+      "name": "Band of First Breath",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Spiritborn_003_x1",
+      "classes": [],
+      "keys": [
+        "band-of-first-breath"
+      ]
+    },
+    {
+      "hash": "0x00278CA0",
+      "name": "Peacemonger's Signet",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Spiritborn_004_x1",
+      "classes": [],
+      "keys": [
+        "peacemongers-signet"
+      ]
+    },
+    {
+      "hash": "0x00278CA2",
+      "name": "Ring of the Midday Hunt",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Spiritborn_005_x1",
+      "classes": [],
+      "keys": [
+        "ring-of-the-midday-hunt"
+      ]
+    },
+    {
+      "hash": "0x00279054",
+      "name": "Tuskhelm of Joritz the Mighty",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Barb_100",
+      "classes": [],
+      "keys": [
+        "tuskhelm-of-joritz-the-mighty"
+      ]
+    },
+    {
+      "hash": "0x00279056",
+      "name": "Rage of Harrogath",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Barb_100",
+      "classes": [],
+      "keys": [
+        "rage-of-harrogath"
+      ]
+    },
+    {
+      "hash": "0x00279058",
+      "name": "Ramaladni's Magnum Opus",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Barb_101",
+      "classes": [],
+      "keys": [
+        "ramaladnis-magnum-opus"
+      ]
+    },
+    {
+      "hash": "0x0027905A",
+      "name": "Sabre of Tsasgal",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Barb_103",
+      "classes": [],
+      "keys": [
+        "sabre-of-tsasgal"
+      ]
+    },
+    {
+      "hash": "0x0027905C",
+      "name": "Arreat's Bearing",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Barb_100",
+      "classes": [],
+      "keys": [
+        "arreats-bearing"
+      ]
+    },
+    {
+      "hash": "0x0027905E",
+      "name": "Chainscourged Mail",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Barb_101",
+      "classes": [],
+      "keys": [
+        "chainscourged-mail"
+      ]
+    },
+    {
+      "hash": "0x00279060",
+      "name": "Hooves of the Mountain God",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Barb_101",
+      "classes": [],
+      "keys": [
+        "hooves-of-the-mountain-god"
+      ]
+    },
+    {
+      "hash": "0x00279062",
+      "name": "Ring of Red Furor",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Barb_100",
+      "classes": [],
+      "keys": [
+        "ring-of-red-furor"
+      ]
+    },
+    {
+      "hash": "0x00279064",
+      "name": "Emblem of Staalbreak",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Barb_102_x2",
+      "classes": [],
+      "keys": [
+        "emblem-of-staalbreak"
+      ]
+    },
+    {
+      "hash": "0x00279066",
+      "name": "Dark Stalker's Medallion",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Barb_103_x2",
+      "classes": [],
+      "keys": [
+        "dark-stalkers-medallion"
+      ]
+    },
+    {
+      "hash": "0x00279068",
+      "name": "Nomad's Longing Heart",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Barb_104_x2",
+      "classes": [],
+      "keys": [
+        "nomads-longing-heart"
+      ]
+    },
+    {
+      "hash": "0x0027906A",
+      "name": "The Open Eye of Gorgorra",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Barb_105_x2",
+      "classes": [],
+      "keys": [
+        "the-open-eye-of-gorgorra"
+      ]
+    },
+    {
+      "hash": "0x002790C7",
+      "name": "Anathema of the Primes",
+      "internal": "Talisman_Charm_Unique_2HSword_Unique_Warlock_001",
+      "classes": [],
+      "keys": [
+        "anathema-of-the-primes"
+      ]
+    },
+    {
+      "hash": "0x002790CB",
+      "name": "Scepter of the Three",
+      "internal": "Talisman_Charm_Unique_2HMace_Unique_Warlock_001",
+      "classes": [],
+      "keys": [
+        "scepter-of-the-three"
+      ]
+    },
+    {
+      "hash": "0x002790CD",
+      "name": "Dirge of Odium",
+      "internal": "Talisman_Charm_Unique_2HAxe_Unique_Warlock_001",
+      "classes": [],
+      "keys": [
+        "dirge-of-odium"
+      ]
+    },
+    {
+      "hash": "0x002790CF",
+      "name": "Seed of Horazon",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Warlock_001",
+      "classes": [],
+      "keys": [
+        "seed-of-horazon"
+      ]
+    },
+    {
+      "hash": "0x002790D1",
+      "name": "Moloch's Beating Flame",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Warlock_002",
+      "classes": [],
+      "keys": [
+        "molochs-beating-flame"
+      ]
+    },
+    {
+      "hash": "0x002790D3",
+      "name": "Night Terror",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Warlock_003",
+      "classes": [],
+      "keys": [
+        "night-terror"
+      ]
+    },
+    {
+      "hash": "0x002790D7",
+      "name": "Morlu Fleshward",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Warlock_004",
+      "classes": [],
+      "keys": [
+        "morlu-fleshward"
+      ]
+    },
+    {
+      "hash": "0x002790D9",
+      "name": "Fleshwrit Carapace",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Warlock_001",
+      "classes": [],
+      "keys": [
+        "fleshwrit-carapace"
+      ]
+    },
+    {
+      "hash": "0x00279654",
+      "name": "The Gloom Ward",
+      "internal": "Talisman_Charm_Unique_1HShield_Unique_Necro_101",
+      "classes": [],
+      "keys": [
+        "the-gloom-ward"
+      ]
+    },
+    {
+      "hash": "0x00279656",
+      "name": "Bloodless Scream",
+      "internal": "Talisman_Charm_Unique_2HScythe_Unique_Necro_100",
+      "classes": [],
+      "keys": [
+        "bloodless-scream"
+      ]
+    },
+    {
+      "hash": "0x00279658",
+      "name": "Red Blessing",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Necro_100_x2",
+      "classes": [],
+      "keys": [
+        "red-blessing"
+      ]
+    },
+    {
+      "hash": "0x0027965A",
+      "name": "Will of Rathma",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Necro_102",
+      "classes": [],
+      "keys": [
+        "will-of-rathma"
+      ]
+    },
+    {
+      "hash": "0x0027965C",
+      "name": "Blood Moon Breeches",
+      "internal": "Talisman_Charm_Unique_Pants_Unique_Necro_100",
+      "classes": [],
+      "keys": [
+        "blood-moon-breeches"
+      ]
+    },
+    {
+      "hash": "0x0027965E",
+      "name": "Pact of Bone",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Necro_100_x2",
+      "classes": [],
+      "keys": [
+        "pact-of-bone"
+      ]
+    },
+    {
+      "hash": "0x00279660",
+      "name": "Omen of Pain",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Necro_102",
+      "classes": [],
+      "keys": [
+        "omen-of-pain"
+      ]
+    },
+    {
+      "hash": "0x00279E8C",
+      "name": "Gravewalker's Hand",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Necro_105",
+      "classes": [],
+      "keys": [
+        "gravewalkers-hand"
+      ]
+    },
+    {
+      "hash": "0x00279EBF",
+      "name": "Orsivane",
+      "internal": "Talisman_Charm_Unique_1HMace_Unique_Sorc_100",
+      "classes": [],
+      "keys": [
+        "orsivane"
+      ]
+    },
+    {
+      "hash": "0x00279EC1",
+      "name": "Emberfury",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Sorc_103_x2",
+      "classes": [],
+      "keys": [
+        "emberfury"
+      ]
+    },
+    {
+      "hash": "0x00279EC3",
+      "name": "Molten Band",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Sorc_103_x2",
+      "classes": [],
+      "keys": [
+        "molten-band"
+      ]
+    },
+    {
+      "hash": "0x00279EC5",
+      "name": "Drognan's Anguish",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Sorc_104_x2",
+      "classes": [],
+      "keys": [
+        "drognans-anguish"
+      ]
+    },
+    {
+      "hash": "0x00279EC7",
+      "name": "Tal Rasha's Iridescent Loop",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Sorc_101",
+      "classes": [],
+      "keys": [
+        "tal-rashas-iridescent-loop"
+      ]
+    },
+    {
+      "hash": "0x00279EC9",
+      "name": "Esu's Heirloom",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Sorc_100",
+      "classes": [],
+      "keys": [
+        "esus-heirloom"
+      ]
+    },
+    {
+      "hash": "0x0027D9A8",
+      "name": "Doombringer",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "doombringer"
+      ]
+    },
+    {
+      "hash": "0x0027D9D0",
+      "name": "Shattered Vow",
+      "internal": "Talisman_Charm_Unique_2HPolearm_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "shattered-vow"
+      ]
+    },
+    {
+      "hash": "0x0027D9DD",
+      "name": "The Grandfather",
+      "internal": "Talisman_Charm_Unique_2HSword_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "the-grandfather"
+      ]
+    },
+    {
+      "hash": "0x0027D9ED",
+      "name": "Melted Heart of Selig",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Generic_100",
+      "classes": [],
+      "keys": [
+        "melted-heart-of-selig"
+      ]
+    },
+    {
+      "hash": "0x0027DA64",
+      "name": "Shroud of False Death",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Generic_103",
+      "classes": [],
+      "keys": [
+        "shroud-of-false-death"
+      ]
+    },
+    {
+      "hash": "0x0027DA6B",
+      "name": "Tyrael's Might",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Generic_127",
+      "classes": [],
+      "keys": [
+        "tyraels-might"
+      ]
+    },
+    {
+      "hash": "0x0027DA72",
+      "name": "Nesekem, the Herald",
+      "internal": "Talisman_Charm_Unique_Glaive_Unique_Spiritborn_014_x1",
+      "classes": [],
+      "keys": [
+        "nesekem-the-herald"
+      ]
+    },
+    {
+      "hash": "0x0027DA82",
+      "name": "Andariel's Visage",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "andariels-visage"
+      ]
+    },
+    {
+      "hash": "0x0027DA88",
+      "name": "Harlequin Crest",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Generic_002",
+      "classes": [],
+      "keys": [
+        "harlequin-crest"
+      ]
+    },
+    {
+      "hash": "0x0027DA91",
+      "name": "Heir of Perdition",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Generic_004",
+      "classes": [],
+      "keys": [
+        "heir-of-perdition"
+      ]
+    },
+    {
+      "hash": "0x0027DA9E",
+      "name": "Ring of Starless Skies",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Generic_101",
+      "classes": [],
+      "keys": [
+        "ring-of-starless-skies"
+      ]
+    },
+    {
+      "hash": "0x0027DAA0",
+      "name": "El'Druin, Sword of Justice",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Generic_002",
+      "classes": [],
+      "keys": [
+        "eldruin-sword-of-justice"
+      ]
+    },
+    {
+      "hash": "0x0028646B",
+      "name": "Leoric's Crown",
+      "internal": "Helm_Unique_Generic_005",
+      "classes": [],
+      "keys": [
+        "leorics-crown"
+      ]
+    },
+    {
+      "hash": "0x0028646E",
+      "name": "Squirt's Blouse",
+      "internal": "Chest_Unique_Generic_104",
+      "classes": [],
+      "keys": [
+        "squirts-blouse"
+      ]
+    },
+    {
+      "hash": "0x00286472",
+      "name": "Nemesis Bracers",
+      "internal": "Gloves_Unique_Generic_006",
+      "classes": [],
+      "keys": [
+        "nemesis-bracers"
+      ]
+    },
+    {
+      "hash": "0x00286474",
+      "name": "Messerschmidt's Reaver",
+      "internal": "2HAxe_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "messerschmidts-reaver"
+      ]
+    },
+    {
+      "hash": "0x00286476",
+      "name": "In-Geom",
+      "internal": "1HSword_Unique_Generic_103",
+      "classes": [],
+      "keys": [
+        "in-geom"
+      ]
+    },
+    {
+      "hash": "0x00286478",
+      "name": "Arioc's Needle",
+      "internal": "2HPolearm_Unique_Generic_002",
+      "classes": [],
+      "keys": [
+        "ariocs-needle"
+      ]
+    },
+    {
+      "hash": "0x0028647A",
+      "name": "Henri's Perquisition",
+      "internal": "1HFocus_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "henris-perquisition"
+      ]
+    },
+    {
+      "hash": "0x0028647E",
+      "name": "Stone of Jordan",
+      "internal": "Ring_Unique_Generic_108",
+      "classes": [],
+      "keys": [
+        "stone-of-jordan"
+      ]
+    },
+    {
+      "hash": "0x00289CF3",
+      "name": "Stealth",
+      "internal": "Runeword_Stealth",
+      "classes": [],
+      "keys": [
+        "stealth"
+      ]
+    },
+    {
+      "hash": "0x00289E59",
+      "name": "Insight",
+      "internal": "Runeword_Insight_2HStaff",
+      "classes": [],
+      "keys": [
+        "insight"
+      ]
+    },
+    {
+      "hash": "0x0028CCC8",
+      "name": "Squirt's Blouse",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Generic_104",
+      "classes": [],
+      "keys": [
+        "squirts-blouse"
+      ]
+    },
+    {
+      "hash": "0x0028CCD6",
+      "name": "The Furnace",
+      "internal": "Talisman_Charm_Unique_2HMace_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "the-furnace"
+      ]
+    },
+    {
+      "hash": "0x0028CD29",
+      "name": "Henri's Perquisition",
+      "internal": "Talisman_Charm_Unique_1HFocus_Unique_Generic_001",
+      "classes": [],
+      "keys": [
+        "henris-perquisition"
+      ]
+    },
+    {
+      "hash": "0x0028CD2B",
+      "name": "In-Geom",
+      "internal": "Talisman_Charm_Unique_1HSword_Unique_Generic_103",
+      "classes": [],
+      "keys": [
+        "in-geom"
+      ]
+    },
+    {
+      "hash": "0x0028CD2D",
+      "name": "Arioc's Needle",
+      "internal": "Talisman_Charm_Unique_2HPolearm_Unique_Generic_002",
+      "classes": [],
+      "keys": [
+        "ariocs-needle"
+      ]
+    },
+    {
+      "hash": "0x0028CD2F",
+      "name": "Nemesis Bracers",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Generic_006",
+      "classes": [],
+      "keys": [
+        "nemesis-bracers"
+      ]
+    },
+    {
+      "hash": "0x0028CD31",
+      "name": "Stone of Jordan",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Generic_108",
+      "classes": [],
+      "keys": [
+        "stone-of-jordan"
+      ]
+    },
+    {
+      "hash": "0x0028CF08",
+      "name": "Gospel of the Devotee",
+      "internal": "Talisman_Charm_Unique_1HFocus_Unique_Necro_100",
+      "classes": [],
+      "keys": [
+        "gospel-of-the-devotee"
+      ]
+    },
+    {
+      "hash": "0x0028CFEA",
+      "name": "Infernal Homunculus",
+      "internal": "Talisman_Charm_Unique_1HFocus_Unique_Warlock_001",
+      "classes": [],
+      "keys": [
+        "infernal-homunculus"
+      ]
+    },
+    {
+      "hash": "0x0028D091",
+      "name": "Eye of Baal",
+      "internal": "Talisman_Charm_Unique_1HFocus_Unique_Warlock_002",
+      "classes": [],
+      "keys": [
+        "eye-of-baal"
+      ]
+    },
+    {
+      "hash": "0x0028D093",
+      "name": "The Hemat Stone",
+      "internal": "Talisman_Charm_Unique_Amulet_Unique_Warlock_004",
+      "classes": [],
+      "keys": [
+        "the-hemat-stone"
+      ]
+    },
+    {
+      "hash": "0x0028D095",
+      "name": "Hellhound's Sabatons",
+      "internal": "Talisman_Charm_Unique_Boots_Unique_Warlock_002",
+      "classes": [],
+      "keys": [
+        "hellhounds-sabatons"
+      ]
+    },
+    {
+      "hash": "0x0028D0E1",
+      "name": "Ae'grom's Schism",
+      "internal": "Talisman_Charm_Unique_Chest_Unique_Warlock_002",
+      "classes": [],
+      "keys": [
+        "aegroms-schism"
+      ]
+    },
+    {
+      "hash": "0x0028D0EF",
+      "name": "Grasp of Shadow",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Rogue_100",
+      "classes": [],
+      "keys": [
+        "grasp-of-shadow"
+      ]
+    },
+    {
+      "hash": "0x0028D0F1",
+      "name": "Hand of Apotheosis",
+      "internal": "Talisman_Charm_Unique_Gloves_Unique_Warlock_002",
+      "classes": [],
+      "keys": [
+        "hand-of-apotheosis"
+      ]
+    },
+    {
+      "hash": "0x0028D0F3",
+      "name": "Rictus of Terror",
+      "internal": "Talisman_Charm_Unique_Helm_Unique_Warlock_004",
+      "classes": [],
+      "keys": [
+        "rictus-of-terror"
+      ]
+    },
+    {
+      "hash": "0x0028D0F5",
+      "name": "Thundergod's Blessing",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Generic_104_x2",
+      "classes": [],
+      "keys": [
+        "thundergods-blessing"
+      ]
+    },
+    {
+      "hash": "0x0028D0F7",
+      "name": "Signet of Pelghain",
+      "internal": "Talisman_Charm_Unique_Ring_Unique_Generic_105_x2",
+      "classes": [],
+      "keys": [
+        "signet-of-pelghain"
+      ]
+    },
+    {
+      "hash": "0x0028D0F9",
+      "name": "The Mortacrux",
+      "internal": "Talisman_Charm_Unique_S05_BSK_1HDagger_Unique_Necro_001",
+      "classes": [],
+      "keys": [
+        "the-mortacrux"
+      ]
+    },
+    {
+      "hash": "0x0028D0FB",
+      "name": "The Third Blade",
+      "internal": "Talisman_Charm_Unique_S05_BSK_1HSword_Unique_Barbarian_001",
+      "classes": [],
+      "keys": [
+        "the-third-blade"
+      ]
+    },
+    {
+      "hash": "0x0028D0FD",
+      "name": "The Basilisk",
+      "internal": "Talisman_Charm_Unique_S05_BSK_2HStaff_Unique_Druid_001",
+      "classes": [],
+      "keys": [
+        "the-basilisk"
+      ]
+    },
+    {
+      "hash": "0x0028D0FF",
+      "name": "Vox Omnium",
+      "internal": "Talisman_Charm_Unique_S05_BSK_2HStaff_Unique_Sorcerer_001",
+      "classes": [],
+      "keys": [
+        "vox-omnium"
+      ]
+    },
+    {
+      "hash": "0x0028D396",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HShield",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D398",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HSword",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D39A",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HAxe",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D39C",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HFocus",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D39F",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HScythe",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D3A1",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HDagger",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D3A3",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HMace",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D63D",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HTotem",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D63F",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_1HFlail",
+      "classes": [],
+      "keys": [
+        "phoenix"
+      ]
+    },
+    {
+      "hash": "0x0028D642",
+      "name": "Enigma",
+      "internal": "Runeword_Enigma",
+      "classes": [],
+      "keys": [
+        "enigma"
+      ]
+    },
+    {
+      "hash": "0x0028D6CB",
+      "name": "Grief",
+      "internal": "Runeword_Grief_1HSword",
+      "classes": [],
+      "keys": [
+        "grief"
+      ]
+    },
+    {
+      "hash": "0x0028D9F0",
+      "name": "Leaf",
+      "internal": "Runeword_Leaf",
+      "classes": [],
+      "keys": [
+        "leaf"
+      ]
+    },
+    {
+      "hash": "0x0028DBE8",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_2HScythe",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028DE9B",
+      "name": "Edge",
+      "internal": "Runeword_Edge_2HBow",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028DF3E",
+      "name": "Lore",
+      "internal": "Runeword_Lore",
+      "classes": [],
+      "keys": [
+        "lore"
+      ]
+    },
+    {
+      "hash": "0x0028DF4D",
+      "name": "Ancient's Pledge",
+      "internal": "Runeword_Ancients_Pledge_Shield",
+      "classes": [],
+      "keys": [
+        "ancients-pledge"
+      ]
+    },
+    {
+      "hash": "0x0028DF68",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_1HSword",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028E223",
+      "name": "Strength",
+      "internal": "Runeword_Strength_1HMace",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028E299",
+      "name": "Zephyr",
+      "internal": "Runeword_Zephyr_2HBow",
+      "classes": [],
+      "keys": [
+        "zephyr"
+      ]
+    },
+    {
+      "hash": "0x0028E2B0",
+      "name": "Pattern",
+      "internal": "Runeword_Pattern",
+      "classes": [],
+      "keys": [
+        "pattern"
+      ]
+    },
+    {
+      "hash": "0x0028F1E1",
+      "name": "Holy Thunder",
+      "internal": "Runeword_HolyThunder",
+      "classes": [],
+      "keys": [
+        "holy-thunder"
+      ]
+    },
+    {
+      "hash": "0x0028F1E9",
+      "name": "Prudence",
+      "internal": "Runeword_Prudence",
+      "classes": [],
+      "keys": [
+        "prudence"
+      ]
+    },
+    {
+      "hash": "0x0028F1F3",
+      "name": "King's Grace",
+      "internal": "Runeword_KingsGrace",
+      "classes": [],
+      "keys": [
+        "kings-grace"
+      ]
+    },
+    {
+      "hash": "0x0028F20B",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F211",
+      "name": "Rain",
+      "internal": "Runeword_Rain",
+      "classes": [],
+      "keys": [
+        "rain"
+      ]
+    },
+    {
+      "hash": "0x0028F523",
+      "name": "Hellfire Torch",
+      "internal": "S15_Charm_Unique_HellfireTorch",
+      "classes": [],
+      "keys": [
+        "hellfire-torch"
+      ]
+    },
+    {
+      "hash": "0x0028F5C2",
+      "name": "Annihilus",
+      "internal": "S15_Charm_Unique_Annihilus",
+      "classes": [],
+      "keys": [
+        "annihilus"
+      ]
+    },
+    {
+      "hash": "0x0028F8C4",
+      "name": "Holy Thunder",
+      "internal": "Runeword_HolyThunder_Flail",
+      "classes": [],
+      "keys": [
+        "holy-thunder"
+      ]
+    },
+    {
+      "hash": "0x0028F8D2",
+      "name": "King's Grace",
+      "internal": "Runeword_KingsGrace_Sword",
+      "classes": [],
+      "keys": [
+        "kings-grace"
+      ]
+    },
+    {
+      "hash": "0x0028F8D4",
+      "name": "King's Grace",
+      "internal": "Runeword_KingsGrace_Flail",
+      "classes": [],
+      "keys": [
+        "kings-grace"
+      ]
+    },
+    {
+      "hash": "0x0028F8F6",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_Flail",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F8F8",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_Sword",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F8FD",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_Dagger",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F8FF",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_Focus",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F901",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_Mace",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F903",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_Scythe",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F905",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_OffHandTotem",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F907",
+      "name": "Call to Arms",
+      "internal": "Runeword_CalltoArms_Wand",
+      "classes": [],
+      "keys": [
+        "call-to-arms"
+      ]
+    },
+    {
+      "hash": "0x0028F95C",
+      "name": "Strength",
+      "internal": "Runeword_Strength_Flail",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F95E",
+      "name": "Strength",
+      "internal": "Runeword_Strength_Sword",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F960",
+      "name": "Strength",
+      "internal": "Runeword_Strength_Axe",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F962",
+      "name": "Strength",
+      "internal": "Runeword_Strength_Dagger",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F966",
+      "name": "Strength",
+      "internal": "Runeword_Strength_Focus",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F96C",
+      "name": "Strength",
+      "internal": "Runeword_Strength_Scythe",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F973",
+      "name": "Strength",
+      "internal": "Runeword_Strength_OffHandTotem",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F975",
+      "name": "Strength",
+      "internal": "Runeword_Strength_Wand",
+      "classes": [],
+      "keys": [
+        "strength"
+      ]
+    },
+    {
+      "hash": "0x0028F9E8",
+      "name": "Ancient's Pledge",
+      "internal": "Runeword_Ancients_Pledge_FocusBookOffHand",
+      "classes": [],
+      "keys": [
+        "ancients-pledge"
+      ]
+    },
+    {
+      "hash": "0x0028F9F6",
+      "name": "Ancient's Pledge",
+      "internal": "Runeword_Ancients_Pledge_OffHandTotem",
+      "classes": [],
+      "keys": [
+        "ancients-pledge"
+      ]
+    },
+    {
+      "hash": "0x0028FB03",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_Dagger",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB07",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_Axe",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB09",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_FocusBookOffHand",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB0B",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_OffHandTotem",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB0D",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_Shield",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB0F",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_Flail",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB11",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_Mace",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB17",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_Scythe",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB1B",
+      "name": "Spirit",
+      "internal": "Runeword_Spirit_Wand",
+      "classes": [],
+      "keys": [
+        "spirit"
+      ]
+    },
+    {
+      "hash": "0x0028FB87",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Staff",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBA3",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Axe2H",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBA5",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Crossbow2H",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBA7",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Mace2H",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBAB",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Sword2H",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBAD",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Polearm",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBAF",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Glaive",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBB1",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Quarterstaff",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FBB3",
+      "name": "Infinity",
+      "internal": "Runeword_Infinity_Bow",
+      "classes": [],
+      "keys": [
+        "infinity"
+      ]
+    },
+    {
+      "hash": "0x0028FCB9",
+      "name": "Insight",
+      "internal": "Runeword_Insight_Bow",
+      "classes": [],
+      "keys": [
+        "insight"
+      ]
+    },
+    {
+      "hash": "0x0028FCBD",
+      "name": "Insight",
+      "internal": "Runeword_Insight_Crossbow2H",
+      "classes": [],
+      "keys": [
+        "insight"
+      ]
+    },
+    {
+      "hash": "0x0028FCBF",
+      "name": "Insight",
+      "internal": "Runeword_Insight_Polearm",
+      "classes": [],
+      "keys": [
+        "insight"
+      ]
+    },
+    {
+      "hash": "0x0028FCC1",
+      "name": "Insight",
+      "internal": "Runeword_Insight_Glaive",
+      "classes": [],
+      "keys": [
+        "insight"
+      ]
+    },
+    {
+      "hash": "0x0028FCC3",
+      "name": "Insight",
+      "internal": "Runeword_Insight_Quarterstaff",
+      "classes": [],
+      "keys": [
+        "insight"
+      ]
+    },
+    {
+      "hash": "0x0028FCC5",
+      "name": "Insight",
+      "internal": "Runeword_Insight_Scythe2H",
+      "classes": [],
+      "keys": [
+        "insight"
+      ]
+    },
+    {
+      "hash": "0x0028FD05",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Staff",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD09",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Crossbow2H",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD0B",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Polearm",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD0D",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Glaive",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD0F",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Quarterstaff",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD11",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Scythe2H",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD1D",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Axe2H",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD1F",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Mace2H",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FD22",
+      "name": "Edge",
+      "internal": "Runeword_Edge_Sword2H",
+      "classes": [],
+      "keys": [
+        "edge"
+      ]
+    },
+    {
+      "hash": "0x0028FDFA",
+      "name": "Zephyr",
+      "internal": "Runeword_Zephyr_Crossbow",
+      "classes": [],
+      "keys": [
+        "zephyr"
+      ]
+    },
+    {
+      "hash": "0x0028FE54",
+      "name": "Grief",
+      "internal": "Runeword_Grief_Axe",
+      "classes": [],
+      "keys": [
+        "grief"
+      ]
+    },
+    {
+      "hash": "0x0028FE6C",
+      "name": "Phoenix",
+      "internal": "Runeword_Phoenix_Wand",
+      "classes": [],
+      "keys": [
+        "phoenix"
       ]
     }
   ]

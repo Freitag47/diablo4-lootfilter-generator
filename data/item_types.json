@@ -95,13 +95,6 @@
       ]
     },
     {
-      "hash": "0x0006D168",
-      "name": "Hand Crossbow",
-      "keys": [
-        "hand-crossbow"
-      ]
-    },
-    {
       "hash": "0x0006D169",
       "name": "Crossbow",
       "keys": [
@@ -190,6 +183,27 @@
       "name": "Horadric Seal",
       "keys": [
         "horadric-seal"
+      ]
+    },
+    {
+      "hash": "0x00234A98",
+      "name": "Flail",
+      "keys": [
+        "flail"
+      ]
+    },
+    {
+      "hash": "0x00165271",
+      "name": "Glaive",
+      "keys": [
+        "glaive"
+      ]
+    },
+    {
+      "hash": "0x0016D22D",
+      "name": "Quarterstaff",
+      "keys": [
+        "quarterstaff"
       ]
     }
   ]

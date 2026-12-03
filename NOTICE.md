@@ -15,7 +15,9 @@ format and datamined game data. Thanks to:
   https://github.com/Upsilon72/d4-filter-generator
 - **d4lfteam / d4lf**: reference for build site extraction and affix name
   matching. https://github.com/d4lfteam/d4lf
-- **DiabloTools / d4data**: the CoreTOC SNO tables underlying the datamined ids.
+- **DiabloTools / d4data** (MIT License): the CoreTOC SNO tables underlying the
+  datamined ids, and the ids and names of the uniques added to
+  `data/uniques.json` after Season 14 (`tools/add_d4data_uniques.py`).
   https://github.com/DiabloTools/d4data
 
 Affix ids are datamined game data (identifiers, not creative content). Diablo 4
